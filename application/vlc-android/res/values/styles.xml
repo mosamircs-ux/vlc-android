@@ -25,20 +25,20 @@
 
         <item name="colorPrimary">@color/orange800</item>
         <item name="colorPrimaryDark">@color/orange700</item>
-        <item name="colorSecondary">@color/orange800</item>
-        <item name="colorOnSecondary">@color/grey50</item>
+        <item name="colorSecondary">@color/brand_cyan</item>
+        <item name="colorOnSecondary">@color/white</item>
         <item name="colorOnPrimary">@color/white</item>
-        <item name="colorAccent">@color/orange800</item>
+        <item name="colorAccent">@color/orange600</item>
         <item name="windowActionModeOverlay">true</item>
         <item name="actionModeTheme">@style/ThemeOverlay.ActionMode</item>
         <item name="actionModeStyle">@style/ActionMode</item>
-        <item name="colorOnSurface">@color/black</item>
-        <item name="colorControlHighlight">@color/orange800</item>
+        <item name="colorOnSurface">@color/grey900</item>
+        <item name="colorControlHighlight">@color/orange600</item>
         <item name="colorControlNormal">@color/grey700</item>
 
 
         <item name="actionModeBackground">@color/action_mode_light</item>
-        <item name="background_default">@color/white</item>
+        <item name="background_default">@color/brand_surface_light</item>
         <item name="bottom_navigation_background">@drawable/bottom_navigation_background</item>
         <item name="audio_header_background">@color/white</item>
         <item name="audio_header_divider">@color/grey400</item>
@@ -51,7 +51,7 @@
         <item name="round_background">@drawable/round_background</item>
         <item name="bottom_sheet_background">@color/white</item>
         <item name="bookmark_background">@color/white_transparent_90</item>
-        <item name="bottom_sheet_radius">16dp</item>
+        <item name="bottom_sheet_radius">24dp</item>
         <item name="bottom_navigation_color">@color/grey700</item>
         <item name="header_background">@color/whitetransparent_ea</item>
         <item name="background_default_darker">@color/grey200</item>
@@ -221,11 +221,11 @@
 
         <item name="colorPrimary">@color/orange500</item>
         <item name="colorPrimaryDark">@color/transparent</item>
-        <item name="colorAccent">@color/orange600</item>
-        <item name="colorSecondary">@color/orange600</item>
-        <item name="colorOnSecondary">@color/grey50</item>
+        <item name="colorAccent">@color/brand_cyan_light</item>
+        <item name="colorSecondary">@color/brand_cyan</item>
+        <item name="colorOnSecondary">@color/white</item>
         <item name="colorOnPrimary">@color/white</item>
-        <item name="colorControlHighlight">@color/orange500</item>
+        <item name="colorControlHighlight">@color/brand_cyan_light</item>
         <item name="colorControlNormal">@color/grey300</item>
 
         <item name="windowActionModeOverlay">true</item>
@@ -245,7 +245,7 @@
         <item name="round_background">@drawable/round_background_dark</item>
         <item name="bottom_sheet_background">@color/grey875</item>
         <item name="bookmark_background">@color/black_transparent_80</item>
-        <item name="bottom_sheet_radius">16dp</item>
+        <item name="bottom_sheet_radius">24dp</item>
         <item name="bottom_navigation_color">@color/grey500</item>
         <item name="header_background">@color/dark_background</item>
         <item name="background_default_darker">@color/grey875</item>
@@ -284,11 +284,11 @@
         <item name="ariane_text_color">@color/grey50</item>
         <item name="ariane_text_size">14sp</item>
         <item name="player_icon_color">@color/white</item>
-        <item name="card_background">@color/black</item>
-        <item name="default_separator">@color/grey700</item>
+        <item name="card_background">@color/brand_surface_dark</item>
+        <item name="default_separator">@color/brand_border_dark</item>
         <item name="empty_button">@style/Widget.MaterialComponents.Button.OutlinedButton</item>
 
-        <item name="card_border">@color/grey800</item>
+        <item name="card_border">@color/brand_border_dark</item>
         <item name="empty_foreground">@color/grey800</item>
         <item name="empty_background">@color/grey900</item>
         <item name="disabled_overlay_color">@color/black_transparent_50</item>
@@ -798,11 +798,14 @@
     </style>
 
     <style name="ToolbarTitleText" parent="@style/TextAppearance.MaterialComponents.Headline6">
-        <item name="android:textColor">?attr/colorControlNormal</item>
+        <item name="android:textColor">?attr/font_default</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">-0.01</item>
     </style>
 
     <style name="VLCCardView" parent="@style/Widget.MaterialComponents.CardView">
-        <item name="cardCornerRadius">4dp</item>
+        <item name="cardCornerRadius">14dp</item>
+        <item name="cardElevation">2dp</item>
         <item name="background">?attr/card_background</item>
         <item name="android:foreground">?android:attr/selectableItemBackground</item>
         <item name="android:clickable">true</item>

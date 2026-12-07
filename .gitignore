@@ -41,6 +41,9 @@ Thumbs.db
 
 # Signage keys
 *.keystore
+*.jks
+keystore/
+releases/
 
 # Eclipse
 #.classpath

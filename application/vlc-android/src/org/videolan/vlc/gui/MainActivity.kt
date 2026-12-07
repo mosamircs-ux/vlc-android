@@ -29,7 +29,10 @@ import android.view.KeyEvent
 import android.view.Menu
 import android.view.MenuItem
 import android.view.View
+import android.widget.FrameLayout
 import android.widget.ImageView
+import com.google.android.gms.ads.AdView
+import org.videolan.vlc.ads.AdManager
 import androidx.activity.OnBackPressedCallback
 import androidx.activity.addCallback
 import androidx.appcompat.view.ActionMode
@@ -103,6 +106,7 @@ class MainActivity : ContentActivity(),
     private lateinit var mediaLibrary: Medialibrary
     private var scanNeeded = false
     private lateinit var toolbarIcon: ImageView
+    private var adView: AdView? = null
 
     override fun getSnackAnchorView(overAudioPlayer:Boolean): View? {
         val view = super.getSnackAnchorView(overAudioPlayer)
@@ -120,6 +124,12 @@ class MainActivity : ContentActivity(),
 
         /* Set up the action bar */
         prepareActionBar()
+
+        /* Load AdMob adaptive banner & preload interstitial */
+        findViewById<FrameLayout>(R.id.ad_banner_container)?.let { container ->
+            adView = AdManager.loadBanner(this, container)
+        }
+        AdManager.preloadInterstitial(this)
         /* Reload the latest preferences */
         scanNeeded = savedInstanceState == null && settings.getBoolean(KEY_MEDIALIBRARY_AUTO_RESCAN, true)
         mediaLibrary = Medialibrary.getInstance()
@@ -217,6 +227,19 @@ class MainActivity : ContentActivity(),
         }
         updateIncognitoModeIcon()
         configurationChanged(getScreenWidth())
+        adView?.resume()
+        AdManager.maybeShowPendingInterstitial(this)
+    }
+
+    override fun onPause() {
+        adView?.pause()
+        super.onPause()
+    }
+
+    override fun onDestroy() {
+        adView?.destroy()
+        adView = null
+        super.onDestroy()
     }
 
     override fun onRequestPermissionsResult(

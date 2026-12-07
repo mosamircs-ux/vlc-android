@@ -1030,6 +1030,9 @@ open class VideoPlayerActivity : AppCompatActivity(), PlaybackService.Callback, 
 
         // Dismiss the presentation when the activity is not visible.
         displayManager.release()
+        if (!isChangingConfigurations) {
+            org.videolan.vlc.ads.AdManager.markPlaybackCompleted()
+        }
     }
 
     @TargetApi(Build.VERSION_CODES.JELLY_BEAN_MR1)

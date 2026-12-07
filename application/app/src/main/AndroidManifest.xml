@@ -18,5 +18,17 @@
         android:theme="@style/Theme.VLC.Transparent"
         android:usesCleartextTraffic="true"
         android:requestLegacyExternalStorage="true"
-        tools:targetApi="q" />
+        tools:targetApi="q">
+
+        <!-- Google Mobile Ads (AdMob) App ID for Video Editor -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-4969792934066333~6356913295" />
+        <meta-data
+            android:name="com.google.android.gms.ads.flag.OPTIMIZE_INITIALIZATION"
+            android:value="true" />
+        <meta-data
+            android:name="com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING"
+            android:value="true" />
+    </application>
 </manifest>

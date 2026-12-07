@@ -25,15 +25,15 @@
 
         <ImageView
                 android:id="@+id/toolbar_icon"
-                android:layout_width="32dp"
-                android:layout_height="32dp"
-                app:srcCompat="@drawable/ic_incognito" />
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                app:srcCompat="@drawable/ic_icon" />
 
         <TextView
                 android:id="@+id/toolbar_vlc_title"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:paddingStart="16dp"
+                android:paddingStart="12dp"
                 android:paddingEnd="16dp"
                 android:importantForAccessibility="no"
                 android:textAppearance="@style/ToolbarTitleText"
@@ -56,5 +56,12 @@
             layout="@layout/tab_layout"
             android:visibility="gone" />
 
+    <FrameLayout
+            android:id="@+id/ad_banner_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/background_default_darker"
+            android:gravity="center"
+            android:visibility="gone" />
 
 </com.google.android.material.appbar.AppBarLayout>

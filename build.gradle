@@ -50,6 +50,11 @@ allprojects {
     afterEvaluate { project ->
         if (project.hasProperty('android')) {
             project.android {
+                compileSdk = rootProject.ext.compileSdkVersion
+                defaultConfig {
+                    minSdk = rootProject.ext.minSdkVersion
+                    targetSdk = rootProject.ext.targetSdkVersion
+                }
                 compileOptions {
                     sourceCompatibility rootProject.ext.targetJVM
                     targetCompatibility rootProject.ext.targetJVM
@@ -60,10 +65,11 @@ allprojects {
 }
 
 ext {
-    appId = "org.videolan.vlc"
-    versionCode = 3070200
+    appId = "com.mosamircs.videoeditor"
+    versionCode = 2028
     vlcMajorVersion = project.hasProperty('forceVlc4') && project.getProperty('forceVlc4') ? 4 : 3
-    versionName = vlcMajorVersion == 3 ? '3.7.2' : '4.0.0-preview - ' + versionCode
+    versionName = '1.0.2'
+    minSdkVersion = 24
     remoteAccessVersion = '0.27.0'
     libvlcVersion = vlcMajorVersion == 3 ? '3.7.7' :'4.0.0-eap29'
     medialibraryVersion = (vlcMajorVersion == 3 ? '0.13.24' : '0.13.22-vlc4')

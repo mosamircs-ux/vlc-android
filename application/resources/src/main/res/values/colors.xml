@@ -3,92 +3,100 @@
 
     <color name="black">#000000</color>
     <color name="white">#ffffff</color>
-    <color name="red">#bb0000</color>
+    <color name="red">#ef4444</color>
+
+    <!-- Video Editor Brand Palette: Electric Violet + Neon Cyan + Midnight Obsidian -->
+    <color name="brand_cyan">#06b6d4</color>
+    <color name="brand_cyan_light">#22d3ee</color>
+    <color name="brand_obsidian">#0b0e1a</color>
+    <color name="brand_surface_dark">#14182b</color>
+    <color name="brand_surface_elevated">#1d233d</color>
+    <color name="brand_border_dark">#2a3152</color>
+    <color name="brand_surface_light">#f8fafc</color>
+    <color name="brand_border_light">#e2e8f0</color>
 
 <!--
-    Material color swatches
-    The main color is always xxx500
+    Brand primary swatches (preserving resource keys across modules with new Electric Violet identity)
 -->
-    <color name="orange50">#fff3e0</color>
-    <color name="orange100">#ffdfae</color>
-    <color name="orange200">#ffca7d</color>
-    <color name="orange300">#ffb54c</color>
-    <color name="orange400">#ffa11a</color>
-    <color name="orange500">#FF8800</color>
-    <color name="orange600">#ff7d00</color>
-    <color name="orange700">#ff7200</color>
-    <color name="orange800">#ff610a</color>
-    <color name="orange900">#ff5014</color>
+    <color name="orange50">#f5f3ff</color>
+    <color name="orange100">#ede9fe</color>
+    <color name="orange200">#ddd6fe</color>
+    <color name="orange300">#c4b5fd</color>
+    <color name="orange400">#a78bfa</color>
+    <color name="orange500">#8b5cf6</color>
+    <color name="orange600">#7c3aed</color>
+    <color name="orange700">#6d28d9</color>
+    <color name="orange800">#6d28d9</color>
+    <color name="orange900">#4c1d95</color>
 
-    <color name="red500transparent_10">#1aff0000</color>
-    <color name="red500transparent25">#40ff0000</color>
-    <color name="red500transparent">#b4ff0000</color>
-    <color name="red200">#EF9A9A</color>
-    <color name="orange500transparent">#b4ff8800</color>
-    <color name="orange500focus">#86ff8800</color>
-    <color name="orange200transparent">#64ffca7d</color>
+    <color name="red500transparent_10">#1aef4444</color>
+    <color name="red500transparent25">#40ef4444</color>
+    <color name="red500transparent">#b4ef4444</color>
+    <color name="red200">#fca5a5</color>
+    <color name="orange500transparent">#b48b5cf6</color>
+    <color name="orange500focus">#868b5cf6</color>
+    <color name="orange200transparent">#64c4b5fd</color>
 
-    <color name="green50">#bdeadd</color>
-    <color name="green100">#a7e3d1</color>
-    <color name="green200">#91dcc5</color>
-    <color name="green300">#7cd5ba</color>
-    <color name="green400">#66cfaf</color>
-    <color name="green500">#50c8a3</color>
-    <color name="green600">#47b99b</color>
-    <color name="green700">#3ea992</color>
-    <color name="green800">#359989</color>
-    <color name="green900">#2b8a81</color>
-    
-    <color name="grey50">#fafafa</color>
-    <color name="grey100">#f5f5f5</color>
-    <color name="grey200">#eeeeee</color>
-    <color name="grey300">#e0e0e0</color>
-    <color name="grey400">#bdbdbd</color>
-    <color name="grey500">#9e9e9e</color>
-    <color name="grey600">#757575</color>
-    <color name="grey700">#616161</color>
-    <color name="grey800">#424242</color>
-    <color name="grey850">#323232</color>
-    <color name="grey875">#2a2a2a</color>
-    <color name="grey900">#212121</color>
+    <color name="green50">#ecfeff</color>
+    <color name="green100">#cffafe</color>
+    <color name="green200">#a5f3fc</color>
+    <color name="green300">#67e8f9</color>
+    <color name="green400">#22d3ee</color>
+    <color name="green500">#06b6d4</color>
+    <color name="green600">#0891b2</color>
+    <color name="green700">#0e7490</color>
+    <color name="green800">#155e75</color>
+    <color name="green900">#164e63</color>
 
-    <color name="action_mode_dark">@color/grey875</color>
-    <color name="action_mode_light">#fff3e0</color>
+    <color name="grey50">#f8fafc</color>
+    <color name="grey100">#f1f5f9</color>
+    <color name="grey200">#e2e8f0</color>
+    <color name="grey300">#cbd5e1</color>
+    <color name="grey400">#94a3b8</color>
+    <color name="grey500">#64748b</color>
+    <color name="grey600">#475569</color>
+    <color name="grey700">#334155</color>
+    <color name="grey800">#232946</color>
+    <color name="grey850">#181d33</color>
+    <color name="grey875">#14182b</color>
+    <color name="grey900">#0f1322</color>
 
+    <color name="action_mode_dark">#1d233d</color>
+    <color name="action_mode_light">#ede9fe</color>
 
-    <color name="dark_background">#131313</color>
+    <color name="dark_background">#0b0e1a</color>
 
-    <color name="playerbackground">#c0141414</color>
-    <color name="playerbackground_invert">#c0ebebeb</color>
-    <color name="black_more_transparent">#88000000</color>
-    <color name="status_bar_transparency">#cb000000</color>
+    <color name="playerbackground">#d00b0e1a</color>
+    <color name="playerbackground_invert">#d0f1f5f9</color>
+    <color name="black_more_transparent">#880b0e1a</color>
+    <color name="status_bar_transparency">#cb0b0e1a</color>
 
-    <color name="grey200transparent">#33eeeeee</color>
+    <color name="grey200transparent">#33e2e8f0</color>
 
     <color name="whitetransparent_b9">#b9ffffff</color>
     <color name="whitetransparent_ea">#eaffffff</color>
 
-    <color name="grey50transparent">#b9fafafa</color>
-    <color name="grey50transparent_ea">#eafafafa</color>
-    <color name="grey300transparent">#80e0e0e0</color>
-    <color name="grey400transparent">#80bdbdbd</color>
-    <color name="grey600transparent">#80757575</color>
-    <color name="grey700transparent">#80616161</color>
-    <color name="grey900transparent_bb">#bb212121</color>
-    <color name="grey900transparent_dd">#dd212121</color>
-    <color name="grey900transparent">#80212121</color>
-    <color name="grey200_transparent_20">#33eeeeee</color>
+    <color name="grey50transparent">#b9f8fafc</color>
+    <color name="grey50transparent_ea">#eaf8fafc</color>
+    <color name="grey300transparent">#80cbd5e1</color>
+    <color name="grey400transparent">#8094a3b8</color>
+    <color name="grey600transparent">#80475569</color>
+    <color name="grey700transparent">#80334155</color>
+    <color name="grey900transparent_bb">#bb0f1322</color>
+    <color name="grey900transparent_dd">#dd0f1322</color>
+    <color name="grey900transparent">#800f1322</color>
+    <color name="grey200_transparent_20">#33e2e8f0</color>
 
-    <color name="mini_player_dark">#121212</color>
-    <color name="mini_visualizer">#BF141414</color>
+    <color name="mini_player_dark">#111528</color>
+    <color name="mini_visualizer">#bf0f1322</color>
 
-    <color name="blacktransparent">#b4000000</color>
+    <color name="blacktransparent">#b40b0e1a</color>
     <color name="whitetransparent">#b4ffffff</color>
     <color name="white_less_transparent">#ccffffff</color>
     <color name="ripple_white">#44ffffff</color>
     <color name="white_more_transparent">#33ffffff</color>
-    <color name="white_audio_player_transparent">#aaffffff</color>
-    <color name="black_audio_player_transparent">#ee2a2a2a</color>
+    <color name="white_audio_player_transparent">#ccffffff</color>
+    <color name="black_audio_player_transparent">#ee14182b</color>
     <color name="transparent">#00000000</color>
     <color name="white_transparent">#01FFFFFF</color>
 
@@ -112,21 +120,18 @@
     <color name="black_transparent_80">#cc000000</color>
     <color name="black_transparent_90">#E6000000</color>
 
-    <color name="orange_800_transparent_10">#1aff610a</color>
-    <color name="orange_800_transparent_20">#33ff610a</color>
-    <color name="orange_500_transparent_20">#33FF8800</color>
+    <color name="orange_800_transparent_10">#1a7c3aed</color>
+    <color name="orange_800_transparent_20">#337c3aed</color>
+    <color name="orange_500_transparent_20">#338b5cf6</color>
 
-    <color name="tv_bg">#34434e</color>
-    <color name="tv_card_content">#34434e</color>
-    <color name="tv_card_content_dark">#1a2c38</color>
-    <color name="tv_card_content_darker">#011422</color>
+    <color name="tv_bg">#121629</color>
+    <color name="tv_card_content">#181e36</color>
+    <color name="tv_card_content_dark">#111528</color>
+    <color name="tv_card_content_darker">#0b0e1a</color>
 
-    <!--test with onboarding colors-->
-    <!--<color name="tv_bg">#1c313a</color>-->
-    <!--<color name="tv_card_content">#396375</color>-->
-    <color name="onboarding_grey">#011422</color>
-    <color name="onboarding_grey_transparent_20">#33011422</color>
-    <color name="onboarding_grey_transparent_75">#BF011422</color>
-    <color name="material_blue">#2196f3</color>
-    <color name="material_pink">#e91e63</color>
+    <color name="onboarding_grey">#0b0e1a</color>
+    <color name="onboarding_grey_transparent_20">#330b0e1a</color>
+    <color name="onboarding_grey_transparent_75">#BF0b0e1a</color>
+    <color name="material_blue">#06b6d4</color>
+    <color name="material_pink">#a855f7</color>
 </resources>

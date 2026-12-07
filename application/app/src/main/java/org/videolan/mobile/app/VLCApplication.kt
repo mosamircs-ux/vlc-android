@@ -28,6 +28,7 @@ import androidx.multidex.MultiDexApplication
 import org.videolan.libvlc.Dialog
 import org.videolan.tools.BitmapCache
 import org.videolan.vlc.ArtworkProvider
+import org.videolan.vlc.ads.AdManager
 import org.videolan.vlc.util.DialogDelegate
 
 private const val TAG = "VLC/VLCApplication"
@@ -42,6 +43,7 @@ class VLCApplication : MultiDexApplication(), Dialog.Callbacks by DialogDelegate
     override fun onCreate() {
         setupApplication()
         super.onCreate()
+        AdManager.initialize(this)
     }
 
     override fun onConfigurationChanged(newConfig: Configuration) {

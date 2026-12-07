@@ -71,6 +71,8 @@ android {
             proguardFile 'proguard.cfg'
             buildConfigField "boolean", "BETA", isBeta()
             resValue 'string', 'benchmark_package_name', 'org.videolan.vlcbenchmark'
+            buildConfigField "String", "ADMOB_BANNER_ID", '"ca-app-pub-4969792934066333/4054183586"'
+            buildConfigField "String", "ADMOB_INTERSTITIAL_ID", '"ca-app-pub-4969792934066333/6245232654"'
         }
         debug {
             buildConfigField "boolean", "BETA", "false"
@@ -78,6 +80,8 @@ android {
             buildConfigField "String", "APP_ID", "\"${rootProject.ext.appId}.debug\""
             resValue 'string', 'tv_provider_authority', "${rootProject.ext.appId}.debug.tv"
             buildConfigField "boolean", "NO_TV", "false"
+            buildConfigField "String", "ADMOB_BANNER_ID", '"ca-app-pub-3940256099942544/6300978111"'
+            buildConfigField "String", "ADMOB_INTERSTITIAL_ID", '"ca-app-pub-3940256099942544/1033173712"'
             multiDexEnabled = true
         }
         vlcBundle {
@@ -154,14 +158,21 @@ task generateSources(type: Jar) {
 }
 
 dependencies {
-    devApi project(':libvlcjni:libvlc')
-    devApi project(':medialibrary')
+    if (findProject(':libvlcjni:libvlc') != null) {
+        devApi project(':libvlcjni:libvlc')
+        devApi project(':medialibrary')
+    } else {
+        devApi "org.videolan.android:libvlc-all:$rootProject.ext.libvlcVersion"
+        devApi "org.videolan.android:medialibrary-all:$rootProject.ext.medialibraryVersion"
+    }
     debugApi "org.videolan.android:libvlc-all:$rootProject.ext.libvlcVersion"
     debugApi "org.videolan.android:medialibrary-all:$rootProject.ext.medialibraryVersion"
     releaseApi "org.videolan.android:libvlc-all:$rootProject.ext.libvlcVersion"
     releaseApi "org.videolan.android:medialibrary-all:$rootProject.ext.medialibraryVersion"
     signedReleaseApi "org.videolan.android:libvlc-all:$rootProject.ext.libvlcVersion"
     signedReleaseApi "org.videolan.android:medialibrary-all:$rootProject.ext.medialibraryVersion"
+    vlcBundleApi "org.videolan.android:libvlc-all:$rootProject.ext.libvlcVersion"
+    vlcBundleApi "org.videolan.android:medialibrary-all:$rootProject.ext.medialibraryVersion"
     api project(':application:tools')
     api project(':application:resources')
     api project(':application:mediadb')
@@ -189,8 +200,11 @@ dependencies {
     api 'androidx.gridlayout:gridlayout:1.0.0'
     api "androidx.car.app:app:$rootProject.ext.carVersion"
 
-    ksp ("org.xerial:sqlite-jdbc:jdbcVersion")
+    ksp ("org.xerial:sqlite-jdbc:$rootProject.ext.jdbcVersion")
     ksp("androidx.room:room-compiler:$rootProject.ext.roomVersion")
+
+    // Google Mobile Ads (AdMob)
+    api 'com.google.android.gms:play-services-ads:23.6.0'
 
     api "androidx.paging:paging-runtime-ktx:$rootProject.ext.pagingVersion"
 
